@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Редактор</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="editor.js" defer></script>
+</head>
+<body>
+  <a href="index.html">На главную</a>
+  <h1>Изменить размер фото</h1>
+  <form>
+    <p><input type="file" id="photo" accept="image/jpeg,image/png,image/webp" required></p>
+    <p>
+      <label for="size">Длинная сторона в пикселях</label>
+      <input type="number" id="size" min="1" max="4096" value="800" required>
+    </p>
+    <p>
+      <label for="format">Формат</label>
+      <select id="format">
+        <option value="png">PNG</option>
+        <option value="jpeg">JPEG</option>
+        <option value="webp">WebP</option>
+      </select>
+    </p>
+    <button>Изменить размер</button>
+  </form>
+  <p id="message"></p>
+  <canvas hidden></canvas>
+  <p><a id="download" hidden>Скачать фото</a></p>
+</body>
+</html>

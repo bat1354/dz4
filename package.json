@@ -1,0 +1,14 @@
+{
+  "name": "homework4-web-api",
+  "version": "1.0.0",
+  "description": "Локальный редактор размеров изображений",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "private": true
+}
